@@ -13,13 +13,13 @@ langchain4j:
     dashscope:
       chat-model:
         model-name: qwen-max
-        api-key: sk-121d9f9b385f4c6c9d9e14aeb5379cc6
+        api-key: <You API Key Here>
       embedding-model:
         model-name: text-embedding-v4
-        api-key: sk-121d9f9b385f4c6c9d9e14aeb5379cc6
+        api-key: <You API Key Here>
       streaming-chat-model:
         model-name: qwen-max
-        api-key: sk-121d9f9b385f4c6c9d9e14aeb5379cc6
+        api-key: <You API Key Here>
 bigmodel:
-  api-key: 6e461c9b29264b88858ca8fb876c91fc.l8G3aHCdaAIfPoTr
+  api-key: <You API Key Here>
 
